@@ -25,7 +25,7 @@ Paste a Kick, Twitch, or YouTube VOD link, download only the exact timestamps yo
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/madirealmadridd-max/k-studio.git
+git clone https://github.com/mehdielmeady/k-studio.git
 cd k-studio
 ```
 
